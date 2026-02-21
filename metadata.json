@@ -1,0 +1,22 @@
+{
+  "name": "OraBaba",
+  "symbol": "ORABABA",
+  "description": "OraBaba is a wholesome Solana memecoin symbolizing fatherhood, protection, and strength. Inspired by viral monkey memes and community spirit.",
+  "image": "https://raw.githubusercontent.com/WebraLabs/OraBaba/main/OraBaba.png",
+  "external_url": "https://www.oramamasol.com/",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/WebraLabs/OraBaba/main/OraBaba.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": []
+  },
+  "links": {
+    "website": "https://www.oramamasol.com/",
+    "twitter": "https://x.com/SeongWooIQ300/status/2024780141600080197"
+  }
+}
